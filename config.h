@@ -21,6 +21,25 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 #pragma once
 
 #define QUICK_TAP_TERM 0
+
+// Настройки для OLED-экранов
+#define OLED_BRIGHTNESS 128
+#define OLED_TIMEOUT 60000
+
+// Скорость шины I2C (400kHz для SSD1306)
+#define I2C_LINK_SPEED 400000
+
+#define SPLIT_USB_DETECT
+#define RGBLIGHT_SPLIT
+/* Select hand configuration */
+
+#define MASTER_LEFT
+// #define MASTER_RIGHT
+#define EE_HANDS
+
+#define USE_SERIAL_PD2
+
+#define TAPPING_FORCE_HOLD
 #define TAPPING_TERM 100
 
 #undef RGBLIGHT_LED_COUNT
